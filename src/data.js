@@ -8,22 +8,22 @@ export const school = {
 }
 
 export const navLinks = [
-  ['Home', '#home'],
-  ['About', '#about'],
-  ['Academics', '#academics'],
-  ['Admissions', '#admissions'],
-  ['Facilities', '#facilities'],
-  ['Student Life', '#life'],
-  ['News', '#news'],
-  ['Contact', '#contact'],
+  ['Home', '/'],
+  ['About', '/about'],
+  ['Academics', '/academics'],
+  ['Admissions', '/admissions'],
+  ['Facilities', '/facilities'],
+  ['Student Life', '/student-life'],
+  ['News', '/news'],
+  ['Contact', '/contact'],
 ]
 
 export const topLinks = [
-  ['Online Admission', '#admissions'],
-  ['Pay Fees', '#contact'],
-  ['Parent Login', '#parent'],
-  ['Student Login', '#parent'],
-  ['Staff Login', '#parent'],
+  ['Online Admission', '/admissions'],
+  ['Pay Fees', '/contact'],
+  ['Parent Login', '/contact'],
+  ['Student Login', '/contact'],
+  ['Staff Login', '/contact'],
 ]
 
 export const about = {
@@ -100,8 +100,8 @@ export const portals = [
 ]
 
 export const contact = [
-  ['Address', 'Bangalore, Karnataka'],
-  ['Phone & WhatsApp', '6282816214'],
-  ['Email', 'raynottbangalore@gamil.com'],
-  ['Office hours', 'Monday - Friday: 9:00 AM - 6:00 PM\nSaturday: 10:00 AM - 4:00 PM\nSunday: Closed'],
+  ['Address', '[School address here]'],
+  ['Phone & WhatsApp', '[School phone number here]'],
+  ['Email', '[admissions email here]'],
+  ['Office hours', '[Monday to Saturday, hours here]'],
 ]

@@ -1,28 +1,27 @@
-# Raynott International School (React + Vite)
+# Raynott International School (React + Vite + React Router)
+
+A multi-page school website. Pages: Home, About, Academics, Admissions, Facilities, Student Life, News, Contact.
 
 ## Project structure
 
-    index.html          page shell
-    src/main.jsx        starts React
-    src/App.jsx         all page sections as components
-    src/data.js         all website text (edit this to change content)
-    src/styles.css      colours, fonts and layout
+    index.html            page shell
+    src/main.jsx          starts React and the router
+    src/App.jsx           list of page routes
+    src/components.jsx    header, footer, page banner
+    src/pages/            one file per page
+    src/data.js           all website text (edit this to change content)
+    src/styles.css        colours, fonts and layout
 
 ## Run on your computer
-
-Install Node.js (nodejs.org), then in this folder:
 
     npm install
     npm run dev
 
-Open the address it prints (usually http://localhost:5173).
-
 ## Deploy to Vercel
 
-1. Push this folder to a GitHub repository (do not upload `node_modules`).
-2. On vercel.com choose Add New > Project and import the repository.
-3. Vercel detects Vite by itself. Leave the settings as they are and click Deploy.
+Push to GitHub (without node_modules), import the repository on vercel.com and click Deploy.
+Page links use a hash (for example /#/about), so no extra Vercel settings are needed.
 
 ## Before you show it
 
-Replace the bracketed address, phone, email and hours in `src/data.js` (the `contact` list at the bottom), and replace the sample messages, news and testimonials.
+Replace the bracketed contact details at the bottom of `src/data.js` and the sample messages, news and testimonials.
