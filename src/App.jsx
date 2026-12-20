@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import {
-  school, navLinks, topLinks, about, messages, stages, academicFeatures, steps,
+  school, navLinks, about, messages, stages, academicFeatures, steps,
   documents, classes, facilities, life, news, testimonials, portals, contact,
 } from './data.js'
 
@@ -31,15 +31,6 @@ function Header() {
   const [open, setOpen] = useState(false)
   return (
     <>
-      <div className="util">
-        <div className="wrap">
-          <span><strong>Admissions open</strong> for the new academic year</span>
-          <div className="links">
-            {topLinks.map(([label, href]) => <a key={label} href={href}>{label}</a>)}
-            <a className="wa" href="#contact">WhatsApp Enquiry</a>
-          </div>
-        </div>
-      </div>
       <header className="main">
         <div className="wrap">
           <a className="brand" href="#home" aria-label="Raynott International School home">
@@ -52,6 +43,7 @@ function Header() {
           <nav id="nav" className={open ? 'open' : ''} aria-label="Main" onClick={() => setOpen(false)}>
             <ul>
               {navLinks.map(([label, href]) => <li key={label}><a href={href}>{label}</a></li>)}
+              <li><a className="nav-cta" href="#admissions">Apply Now</a></li>
             </ul>
           </nav>
         </div>
@@ -63,14 +55,31 @@ function Header() {
 function Hero() {
   return (
     <section className="hero" id="home">
-      <div className="wrap">
-        <div className="tag">Raynott International School</div>
-        <h1>{school.tagline}</h1>
-        <p className="q">{school.quote}</p>
-        <div className="row">
-          <a className="btn" href="#admissions">Apply for Admission</a>
-          <a className="btn ghost" href="#about">Explore Our School</a>
-          <a className="btn ghost" href="#admissions">Enquire Now</a>
+      <div className="wrap hero-grid">
+        <div className="hero-copy">
+          <div className="tag"><span></span> Admissions 2026–27 Open</div>
+          <h1>{school.tagline}</h1>
+          <p className="q">{school.quote}</p>
+          <div className="row">
+            <a className="btn" href="#admissions">Apply for Admission</a>
+            <a className="btn ghost" href="#about">Explore Our School</a>
+          </div>
+          <div className="hero-trust">
+            <div><strong>Holistic</strong><span>Learning</span></div>
+            <div><strong>Modern</strong><span>Classrooms</span></div>
+            <div><strong>Future-ready</strong><span>Education</span></div>
+          </div>
+        </div>
+        <div className="hero-visual" aria-label="Raynott school highlights">
+          <div className="visual-orbit orbit-one"></div>
+          <div className="visual-orbit orbit-two"></div>
+          <div className="hero-emblem"><Logo /></div>
+          <div className="float-card card-one"><b>5</b><span>Learning<br />Stages</span></div>
+          <div className="float-card card-two"><b>360°</b><span>Student<br />Development</span></div>
+          <div className="school-mark">
+            <span>RAYNOTT</span>
+            <small>International School</small>
+          </div>
         </div>
       </div>
     </section>
