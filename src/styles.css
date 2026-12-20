@@ -42,10 +42,52 @@ nav a.nav-cta:hover{background:#f1b52b;color:#241a00;transform:translateY(-1px)}
 .btn.ghost{background:transparent;color:inherit;border-color:currentColor;border-width:1.5px}
 .menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:8px 12px;font:600 15px var(--body);cursor:pointer}
 @media (max-width:900px){
-  .menu-btn{display:block}
-  nav{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);display:none;padding:8px 20px 14px}
-  nav.open{display:block}
-  nav ul{flex-direction:column}
+  header.main .wrap{display:flex;align-items:center;justify-content:space-between}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .hero-visual{width:min(430px,100%);height:390px;margin:0 auto}
+}
+@media (max-width:600px){
+  body{overflow-x:hidden}
+  .wrap{max-width:100%}
+  header.main .wrap{min-height:64px}
+  .brand{max-width:calc(100% - 72px)}
+  .brand span{min-width:0}
+  .brand b{overflow:hidden;text-overflow:ellipsis}
+  nav{top:100%}
+  .hero{padding:38px 0 44px}
+  .hero-grid{gap:30px}
+  .hero h1{font-size:34px;max-width:none}
+  .hero p.q{font-size:16px}
+  .hero .row{display:grid;grid-template-columns:1fr;width:100%;gap:10px}
+  .hero .row .btn{width:100%;text-align:center}
+  .hero-trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:6px}
+  .hero-trust strong{font-size:12px}.hero-trust span{font-size:10px}
+  .hero-visual{height:340px;border-radius:24px}
+  .hero-visual::before{width:240px;height:240px}
+  .orbit-one{width:240px;height:240px}.orbit-two{width:170px;height:170px}
+  .hero-emblem{width:96px;height:96px}.hero-emblem .logo{width:68px;height:68px}
+  .float-card{width:112px;padding:10px 12px}.float-card b{font-size:21px}.float-card span{font-size:10px}
+  .card-one{left:14px;top:24px}.card-two{right:10px;bottom:44px}
+  .school-mark{bottom:12px}.school-mark span{font-size:16px}.school-mark small{font-size:10px}
+  section.s{padding:48px 0}
+  .lead{line-height:1.55}
+  .grid,.vm,.msgs,.life,.news,.portals,.adm,.contact{grid-template-columns:1fr}
+  .mapbox{min-height:280px}
+  form.enq{grid-template-columns:1fr}
+  form.enq .full{grid-column:auto}
+  .tabs{display:grid;grid-template-columns:1fr 1fr}.tab{text-align:center}
+  .values{gap:7px}.values span{font-size:12px;padding:5px 10px}
+  footer .wrap{text-align:center;align-items:center}
+}
+@media (max-width:380px){
+  .brand b{font-size:12px}.brand small{font-size:8px}
+  .menu-btn{min-width:52px;min-height:40px;padding:6px 8px}
+  .hero h1{font-size:30px}
+  .hero-visual{height:310px}
+  .orbit-one{width:210px;height:210px}.orbit-two{width:150px;height:150px}
+  .hero-emblem{width:84px;height:84px}.hero-emblem .logo{width:60px;height:60px}
+  .float-card{width:104px}.card-one{left:10px;top:18px}.card-two{right:8px;bottom:38px}
+  .tabs{grid-template-columns:1fr}
 }
 
 /* Hero */
@@ -219,46 +261,46 @@ section.s{padding:84px 0}.s h2{position:relative}.s h2::after{content:"";display
   .hero .row{justify-content:flex-start}
   .hero-trust{justify-content:flex-start}
 }
-
 @media (max-width:600px){
-  body{font-size:16px}
-  .brand{gap:8px}
-  .brand b{font-size:14px}
-  .brand small{font-size:9px}
-  .logo{width:38px;height:38px}
-  .menu-btn{min-width:56px;padding:7px 10px;font-size:14px}
-  section.s{padding:52px 0}
-  .s h2{font-size:28px}
-  .lead{font-size:16px;margin-bottom:24px}
-  .hero{padding:46px 0 52px}
-  .hero h1{font-size:38px;line-height:1.1;margin:16px 0}
-  .hero p.q{font-size:17px;line-height:1.55}
-  .hero .tag{font-size:11px;padding:6px 10px}
-  .hero .row{display:grid;grid-template-columns:1fr;margin-top:24px}
-  .hero .btn{width:100%;text-align:center;padding:13px 16px}
-  .hero-trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:28px;padding-top:18px}
-  .hero-trust strong{font-size:13px}.hero-trust span{font-size:11px}
-  .grid,.vm,.msgs,.life,.news,.portals{grid-template-columns:1fr}
-  .vm{margin-top:20px}
-  .values{gap:8px;margin-top:20px}.values span{font-size:13px;padding:5px 12px}
-  .card{padding:18px}
-  .msg{gap:12px}.avatar{width:52px;height:52px;font-size:18px}
-  .tabs{display:grid;grid-template-columns:1fr 1fr}.tab{width:100%;padding:9px 8px;font-size:13px}
-  .steps{grid-template-columns:1fr;gap:10px;margin-bottom:28px}.steps li{display:grid;grid-template-columns:38px 1fr;align-items:center;padding:14px}.steps li::before{margin:0}.steps b{margin:0 0 2px}
-  .adm{gap:20px}
-  form.enq{grid-template-columns:1fr}.mapbox{min-height:300px}.contact{gap:18px}
-  .contact-item{grid-template-columns:44px 1fr;padding:12px}.contact-icon{width:44px;height:44px}
-  .contact-item dd{overflow-wrap:anywhere}
-  .map-label{bottom:24px}
-  footer{padding:28px 0}.footer .wrap,footer .wrap{flex-direction:column;text-align:center;align-items:center}
-}
-
-@media (max-width:380px){
-  .wrap{padding-left:12px;padding-right:12px}
-  .brand small{display:none}
-  .hero h1{font-size:34px}
+  body{overflow-x:hidden}
+  .wrap{max-width:100%}
+  header.main .wrap{min-height:64px}
+  .brand{max-width:calc(100% - 72px)}
+  .brand span{min-width:0}
+  .brand b{overflow:hidden;text-overflow:ellipsis}
+  nav{top:100%}
+  .hero{padding:38px 0 44px}
+  .hero-grid{gap:30px}
+  .hero h1{font-size:34px;max-width:none}
+  .hero p.q{font-size:16px}
+  .hero .row{display:grid;grid-template-columns:1fr;width:100%;gap:10px}
+  .hero .row .btn{width:100%;text-align:center}
+  .hero-trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:6px}
   .hero-trust strong{font-size:12px}.hero-trust span{font-size:10px}
+  .hero-visual{height:340px;border-radius:24px}
+  .hero-visual::before{width:240px;height:240px}
+  .orbit-one{width:240px;height:240px}.orbit-two{width:170px;height:170px}
+  .hero-emblem{width:96px;height:96px}.hero-emblem .logo{width:68px;height:68px}
+  .float-card{width:112px;padding:10px 12px}.float-card b{font-size:21px}.float-card span{font-size:10px}
+  .card-one{left:14px;top:24px}.card-two{right:10px;bottom:44px}
+  .school-mark{bottom:12px}.school-mark span{font-size:16px}.school-mark small{font-size:10px}
+  section.s{padding:48px 0}
+  .lead{line-height:1.55}
+  .grid,.vm,.msgs,.life,.news,.portals,.adm,.contact{grid-template-columns:1fr}
+  .mapbox{min-height:280px}
+  form.enq{grid-template-columns:1fr}
+  form.enq .full{grid-column:auto}
+  .tabs{display:grid;grid-template-columns:1fr 1fr}.tab{text-align:center}
+  .values{gap:7px}.values span{font-size:12px;padding:5px 10px}
+  footer .wrap{text-align:center;align-items:center}
+}
+@media (max-width:380px){
+  .brand b{font-size:12px}.brand small{font-size:8px}
+  .menu-btn{min-width:52px;min-height:40px;padding:6px 8px}
+  .hero h1{font-size:30px}
+  .hero-visual{height:310px}
+  .orbit-one{width:210px;height:210px}.orbit-two{width:150px;height:150px}
+  .hero-emblem{width:84px;height:84px}.hero-emblem .logo{width:60px;height:60px}
+  .float-card{width:104px}.card-one{left:10px;top:18px}.card-two{right:8px;bottom:38px}
   .tabs{grid-template-columns:1fr}
-  .contact-item{grid-template-columns:40px 1fr;gap:10px}.contact-icon{width:40px;height:40px}
-  .mapbox{min-height:260px}
 }
