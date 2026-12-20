@@ -100,8 +100,10 @@ export const portals = [
 ]
 
 export const contact = [
-  ['Address', '[School address here]'],
-  ['Phone & WhatsApp', '[School phone number here]'],
-  ['Email', '[admissions email here]'],
-  ['Office hours', '[Monday to Saturday, hours here]'],
+  ['Address', '[Bangalore]'],
+  ['Phone & WhatsApp', '[6282816114]'],
+  ['Email', '[raynotbangalore@gmail.com]'],
+  ['Office hours', '[Monday - Friday: 9:00 AM - 6:00 PM
+Saturday: 10:00 AM - 4:00 PM
+Sunday: Closed]'],
 ]
